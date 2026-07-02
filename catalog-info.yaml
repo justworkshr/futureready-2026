@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: futureready-2026
+  description: "Problem challenges and resources for the FutureReady 2026 class."
+  annotations:
+    github.com/project-slug: justworkshr/futureready-2026
+  tags:
+    []
+spec:
+  lifecycle: production
+  type: service
+  owner: infra
